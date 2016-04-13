@@ -1,5 +1,7 @@
 ##User Interface##
 * Users must be allowed to set default height for each graph
+* Should be a dashboard that shows all metrics which are currently deviating from their normal range
+* Should be able to take two metrics and graph calculation based on their values e.g. graph crashes/sessions. (calculated at graph time or new derived metric created, backpopulated, and recorded moving forward?)
 
 ##System##
 * It must be able to identify long term trends such as a specific machine having more errors/issues than other machines or an entire colo or some other group is performing worse.
