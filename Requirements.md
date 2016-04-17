@@ -19,6 +19,10 @@
 * System should have different machines for UI, data processing, database, data collectors, etc as needed
 * Systems should be able to feed data via locally installed application, web service, direct inserts, remote pull etc
 * System must require login with user roles that limit access
+* System must be able to intake aggregates such as select count(*) from dual or raw data which is aggregated after. 
+* Should be able to take in things such as exceptions and find patterns. 
+* System must not depend on copying all data from the source. Can pull aggregates from source or even graph/analyze directly from the source.
+
 
 ##Optional##
 * Could use Docker containers
