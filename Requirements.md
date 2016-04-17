@@ -2,6 +2,8 @@
 * Users must be allowed to set default height for each graph
 * Should be a dashboard that shows all metrics which are currently deviating from their normal range
 * Should be able to take two metrics and graph calculation based on their values e.g. graph crashes/sessions. (calculated at graph time or new derived metric created, backpopulated, and recorded moving forward?)
+* Should ask admins about recent metric deviations to confirm whether or not it was an issue or rely on admins to record issues.
+* When an issue happens, admins should be able to annotate it explaining what the root cause was, how it was resolved, and what the impact was and provide a ticket number. When the data shows similar behavior, users can see the details from those past events.
 
 ##System##
 * It must be able to identify long term trends such as a specific machine having more errors/issues than other machines or an entire colo or some other group is performing worse.
